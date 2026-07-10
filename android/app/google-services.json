@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "530048226565",
+    "firebase_url": "https://prix-comparator-default-rtdb.firebaseio.com",
+    "project_id": "prix-comparator",
+    "storage_bucket": "prix-comparator.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530048226565:android:73df7efe266162f639d36c",
+        "android_client_info": {
+          "package_name": "com.example.prix_comparator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPXqSe6oI0XDmvre2WeNkXMSLY2_dQ0UU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
